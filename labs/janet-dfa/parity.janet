@@ -26,4 +26,5 @@
 (assert (= false (accepts? "1")) "one flips to odd")
 (assert (= true (accepts? "101")) "two ones")
 (assert (= false (accepts? "1011")) "three ones")
+(accepts? "10x")
 (print "All five DFA checks passed.")
